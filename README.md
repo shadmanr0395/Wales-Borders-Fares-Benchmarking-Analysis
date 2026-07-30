@@ -29,23 +29,23 @@ Every finding tab pulls its numbers live from the Fares tab using SUMIFS for pri
 
 **Finding 2, Peak Time Restriction Coverage.** I checked which routes carry the AW restriction code, the weekday peak hour ban on Off-Peak Day tickets. Confirmed present on 3 of 5 routes (Swansea, Newport, Bridgend), the other 2 were not tested because I had captured a different product for those routes, a data collection gap rather than evidence those routes lack the restriction.
 
-![Finding 2, Peak Time Restriction Coverage](Findings_2.png)
+![Finding 2, Peak Time Restriction Coverage](Findings%202.png)
 
 **Finding 3, First Class Premium Consistency.** Across 12 valid same product pairs spanning 4 routes, First Class costs sit in an unusually tight band, 59.5% to 60.0% more than Standard, averaging 59.8%. That consistency across completely different routes and products suggests TfW applies something close to a fixed formulaic multiplier for First Class rather than pricing each route's premium independently, the strongest finding in the project.
 
-![Finding 3, First Class Premium Consistency](Findings_3.png)
+![Finding 3, First Class Premium Consistency](Findings%203.png)
 
 **Finding 4, Season Ticket Breakeven.** For the 4 routes with both a 7 Day Season and an Anytime Day Return fare, I calculated how many return trips it takes for the season ticket to pay for itself. Also strikingly consistent, 3.42 to 3.66 trips, regardless of whether the route was short (Bridgend) or long (Carmarthen), suggesting TfW's season pricing targets roughly the same weekly usage threshold network wide.
 
-![Finding 4, Season Ticket Breakeven](Findings_4.png)
+![Finding 4, Season Ticket Breakeven](Findings%204.png)
 
 **Finding 5, Off-Peak vs Anytime Savings.** Less consistent than Findings 3 and 4, savings ranged from 3.3% (Swansea) to 10.9% (Bridgend) across the 3 routes where both products existed, a real but secondary finding that clearly does not follow a fixed rule.
 
-![Finding 5, Off-Peak vs Anytime Savings](Findings_5.png)
+![Finding 5, Off-Peak vs Anytime Savings](Findings%205.png)
 
 **Finding 6, PAYG Daily Cap Savings.** Only 2 routes had this product captured, and the saving varied a lot between them, 20.3% on Newport versus 7.6% on Bridgend, roughly a 3x difference, flagged as real but route specific rather than a network wide pattern.
 
-![Finding 6, PAYG Daily Cap Savings](Findings_6.png)
+![Finding 6, PAYG Daily Cap Savings](Findings%206.png)
 
 ## Dashboard
 
