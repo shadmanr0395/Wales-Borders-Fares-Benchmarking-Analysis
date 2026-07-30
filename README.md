@@ -25,7 +25,7 @@ Every finding tab pulls its numbers live from the Fares tab using SUMIFS for pri
 
 **Finding 1, Advance Booking Horizon Pricing.** I tracked all 11 Advance Single fare tiers on the Brecon to Cardiff Central route, from the widest booking window (£16.20) down to the narrowest (£8.90), a 45.1% total spread. The step sizes between tiers are not uniform, mid window tiers compress to roughly 3% steps while the final tiers widen to 7% to 8%, which could reflect a deliberate yield strategy protecting late window revenue.
 
-![Finding 1, Advance Booking Horizon Pricing](Findings_1.png)
+![Finding 1, Advance Booking Horizon Pricing](Findings%201.png)
 
 **Finding 2, Peak Time Restriction Coverage.** I checked which routes carry the AW restriction code, the weekday peak hour ban on Off-Peak Day tickets. Confirmed present on 3 of 5 routes (Swansea, Newport, Bridgend), the other 2 were not tested because I had captured a different product for those routes, a data collection gap rather than evidence those routes lack the restriction.
 
